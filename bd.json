@@ -1,0 +1,1259 @@
+{
+  "CONTACTOR": [
+    {
+      "a": 0,
+      "h": 9.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 5.5HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D09M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 12.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 7.5HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D12M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 18.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 12HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D18M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 25.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 15HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D25M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 32.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 20HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D32M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 38.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 25HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D38M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 40.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 30HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D40AM7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 50.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 40HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D50AM7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 65.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 50HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D65AM7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 80.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 61HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D80M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 95.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 68HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D95M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 115.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 80HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D115M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 150.0,
+      "d": "CONTACTOR TRIFASICO TESYS DECA 108HP 1NA+1NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "LC1D150M7",
+      "t": "auto"
+    },
+    {
+      "a": 0,
+      "h": 10.0,
+      "d": "CONTACTOR TRIFASICO AUXILIAR 3NA+2NC BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "CAD32M7",
+      "t": "cat"
+    },
+    {
+      "a": 0,
+      "h": 10.0,
+      "d": "CONTACTOR TRIFASICO AUXILIAR 5NA BOB 220VAC",
+      "k": "SCHNEIDER",
+      "o": "CAD50M7",
+      "t": "cat"
+    }
+  ],
+  "GUARDAMOTOR": [
+    {
+      "a": 0.63,
+      "h": 1.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 0.5HP 0.63-1A",
+      "k": "SCHNEIDER",
+      "o": "GV2P05",
+      "t": null
+    },
+    {
+      "a": 1.0,
+      "h": 1.6,
+      "d": "GUARDAMOTOR TERMOMAG 440V 0.75HP 1-1.6A",
+      "k": "SCHNEIDER",
+      "o": "GV2P06",
+      "t": null
+    },
+    {
+      "a": 1.6,
+      "h": 2.5,
+      "d": "GUARDAMOTOR TERMOMAG 440V 1.5HP 1.6-2.5A",
+      "k": "SCHNEIDER",
+      "o": "GV2P07",
+      "t": null
+    },
+    {
+      "a": 2.5,
+      "h": 4.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 2HP 2.5-4A",
+      "k": "SCHNEIDER",
+      "o": "GV2P08",
+      "t": null
+    },
+    {
+      "a": 4.0,
+      "h": 6.3,
+      "d": "GUARDAMOTOR TERMOMAG 440V 4HP 4-6.3A",
+      "k": "SCHNEIDER",
+      "o": "GV2P10",
+      "t": null
+    },
+    {
+      "a": 6.3,
+      "h": 10.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 5HP 6.3-10A",
+      "k": "SCHNEIDER",
+      "o": "GV2P14",
+      "t": null
+    },
+    {
+      "a": 9.0,
+      "h": 14.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 10HP 9-14A",
+      "k": "SCHNEIDER",
+      "o": "GV2P16",
+      "t": null
+    },
+    {
+      "a": 13.0,
+      "h": 18.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 10HP 13-18A",
+      "k": "SCHNEIDER",
+      "o": "GV2P20",
+      "t": null
+    },
+    {
+      "a": 17.0,
+      "h": 23.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 12HP 17-23A",
+      "k": "SCHNEIDER",
+      "o": "GV2P21",
+      "t": null
+    },
+    {
+      "a": 17.0,
+      "h": 25.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 5HP 17-25A",
+      "k": "SCHNEIDER",
+      "o": "GV3P25",
+      "t": null
+    },
+    {
+      "a": 20.0,
+      "h": 25.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 15HP 20-25A",
+      "k": "SCHNEIDER",
+      "o": "GV2P22",
+      "t": null
+    },
+    {
+      "a": 23.0,
+      "h": 32.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 20HP 23-32A",
+      "k": "SCHNEIDER",
+      "o": "GV3P32",
+      "t": null
+    },
+    {
+      "a": 24.0,
+      "h": 32.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 20HP 24-32A",
+      "k": "SCHNEIDER",
+      "o": "GV2P32",
+      "t": null
+    },
+    {
+      "a": 30.0,
+      "h": 40.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 28HP 30-40A",
+      "k": "SCHNEIDER",
+      "o": "GV3P40",
+      "t": null
+    },
+    {
+      "a": 37.0,
+      "h": 50.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 38HP 37-50A",
+      "k": "SCHNEIDER",
+      "o": "GV3P50",
+      "t": null
+    },
+    {
+      "a": 48.0,
+      "h": 65.0,
+      "d": "GUARDAMOTOR TERMOMAG 440V 50HP 48-65A",
+      "k": "SCHNEIDER",
+      "o": "GV3P65",
+      "t": null
+    }
+  ],
+  "RELE TÉRMICO": [
+    {
+      "a": 1.0,
+      "h": 1.6,
+      "d": "RELÉ TÉRMICO 1-1.6A",
+      "k": "SCHNEIDER",
+      "o": "LRE06",
+      "t": null
+    },
+    {
+      "a": 1.6,
+      "h": 2.5,
+      "d": "RELÉ TÉRMICO 1.6-2.5A",
+      "k": "SCHNEIDER",
+      "o": "LRE07",
+      "t": null
+    },
+    {
+      "a": 2.5,
+      "h": 4.0,
+      "d": "RELÉ TÉRMICO 2.5-4A",
+      "k": "SCHNEIDER",
+      "o": "LRE08",
+      "t": null
+    },
+    {
+      "a": 4.0,
+      "h": 6.0,
+      "d": "RELÉ TÉRMICO 4-6A",
+      "k": "SCHNEIDER",
+      "o": "LRE10",
+      "t": null
+    }
+  ],
+  "ARRANCADOR ELECTRONICO": [
+    {
+      "a": 0,
+      "h": 17.0,
+      "d": "ARRANCADOR 220-480VAC 50/60HZ 7.5HP-440VAC",
+      "k": "SCHNEIDER",
+      "o": "ATS22D17S6",
+      "t": null
+    },
+    {
+      "a": 17.0,
+      "h": 32.0,
+      "d": "ARRANCADOR 220-480VAC 50/60HZ 15HP-440VAC",
+      "k": "SCHNEIDER",
+      "o": "ATS22D32S6",
+      "t": null
+    },
+    {
+      "a": 32.0,
+      "h": 47.0,
+      "d": "ARRANCADOR 220-480VAC 50/60HZ 30HP-440VAC",
+      "k": "SCHNEIDER",
+      "o": "ATS22D47S6",
+      "t": null
+    }
+  ],
+  "VARIADOR DE FRECUENCIA": [
+    {
+      "a": 0,
+      "h": 5.0,
+      "d": "VFD ATV320 1.5HP 380-500VAC IP20",
+      "k": "SCHNEIDER",
+      "o": "ATV320U15N4B",
+      "t": null
+    },
+    {
+      "a": 5.0,
+      "h": 8.0,
+      "d": "VFD ATV320 3.0HP 380-500VAC IP20",
+      "k": "SCHNEIDER",
+      "o": "ATV320U22N4B",
+      "t": null
+    },
+    {
+      "a": 8.0,
+      "h": 12.0,
+      "d": "VFD ATV320 5.0HP 380-500VAC IP20",
+      "k": "SCHNEIDER",
+      "o": "ATV320U40N4B",
+      "t": null
+    }
+  ],
+  "CONTACTO AUXILIAR PARA CONTACTOR (1NC)": [
+    {
+      "a": 0,
+      "h": 32.0,
+      "d": "BLOQUE DE CONTACTOS AUXILIARES 2NA+2NC",
+      "k": "SCHNEIDER",
+      "o": "LADN22",
+      "t": null
+    }
+  ],
+  "SELECTOR": [
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "SELECTOR 2 POS 1NA FIJAS",
+      "k": "SCHNEIDER",
+      "o": "XB4BD21",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "SELECTOR 2 POS 1NA+1NC FIJAS",
+      "k": "SCHNEIDER",
+      "o": "XB4BD25",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "SELECTOR 3 POS 2NA FIJAS",
+      "k": "SCHNEIDER",
+      "o": "XB4BD33",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "SELECTOR 3 POS 2NA RET CENTRO",
+      "k": "SCHNEIDER",
+      "o": "XB4BD53",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "SELECTOR 2 POS 1NA MANIJA LARGA",
+      "k": "SCHNEIDER",
+      "o": "XB4BJ21",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "SELECTOR 3 POS 2NA MANIJA LARGA",
+      "k": "SCHNEIDER",
+      "o": "XB4BJ33",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "SELECTOR 3 POS 2NA RET CENTRO M.LARGA",
+      "k": "SCHNEIDER",
+      "o": "XB4BJ53",
+      "t": null
+    }
+  ],
+  "RELÉ TEMPORIZADOR": [
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "MULTIFUNCIÓN 24…240VAC/DC 0.05s-300h 2NA/NC",
+      "k": "SCHNEIDER",
+      "o": "RE22R2MYMR",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "RET. CONEXIÓN 24VAC/DC 0.1S-6min 1NA/NC",
+      "k": "SCHNEIDER",
+      "o": "RE17RAMU",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "RET. CONEXIÓN 24…240VAC/DC 0.05s-300h 1NA/NC",
+      "k": "SCHNEIDER",
+      "o": "RE22R1AMR",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "RET. DESCONEXIÓN 24VAC/DC 0.1S-6min 1NA/NC",
+      "k": "SCHNEIDER",
+      "o": "RE17RCMU",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "RET. DESCONEXIÓN 24…240VAC/DC 0.05s-300h 1NA/NC",
+      "k": "SCHNEIDER",
+      "o": "RE22R1CMR",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "ESTRELLA TRIÁNGULO 24…240VAC/DC 0s-30s 1NA/NC",
+      "k": "SCHNEIDER",
+      "o": "RE22RQEMR",
+      "t": null
+    }
+  ],
+  "CABLE FUERZA": [
+    {
+      "aire": 18.0,
+      "ducto": 14.0,
+      "d": "FREETOX NH-80 1.5mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 30.0,
+      "ducto": 24.0,
+      "d": "FREETOX NH-80 2.5mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 35.0,
+      "ducto": 31.0,
+      "d": "FREETOX NH-80 4mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 50.0,
+      "ducto": 39.0,
+      "d": "FREETOX NH-80 6mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 66.0,
+      "ducto": 46.0,
+      "d": "FREETOX NH-80 10mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 99.0,
+      "ducto": 68.0,
+      "d": "FREETOX NH-80 16mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 132.0,
+      "ducto": 88.0,
+      "d": "FREETOX NH-80 25mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 165.0,
+      "ducto": 110.0,
+      "d": "FREETOX NH-80 35mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 204.0,
+      "ducto": 138.0,
+      "d": "FREETOX NH-80 50mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 253.0,
+      "ducto": 165.0,
+      "d": "FREETOX NH-80 70mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 352.0,
+      "ducto": 231.0,
+      "d": "FREETOX NH-80 95mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 413.0,
+      "ducto": 264.0,
+      "d": "FREETOX NH-80 120mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 473.0,
+      "ducto": 303.0,
+      "d": "FREETOX NH-80 150mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 36.0,
+      "ducto": 28.0,
+      "d": "FREETOX NH-80 185mm²",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 30.0,
+      "ducto": 24.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 10MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 41.0,
+      "ducto": 32.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 120MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 53.0,
+      "ducto": 41.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 150MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 73.0,
+      "ducto": 57.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 16MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 98.0,
+      "ducto": 76.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 185MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 129.0,
+      "ducto": 101.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 2.5MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 158.0,
+      "ducto": 125.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 25MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 196.0,
+      "ducto": 150.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 35MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 245.0,
+      "ducto": 192.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 4MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 295.0,
+      "ducto": 232.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 50MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 340.0,
+      "ducto": 269.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 6MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 391.0,
+      "ducto": 309.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 70MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 448.0,
+      "ducto": 353.0,
+      "d": "FREETOX N2XOH 0.6/1KV UNI 95MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 47.0,
+      "ducto": 36.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 120MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 65.0,
+      "ducto": 50.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 150MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 86.0,
+      "ducto": 66.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 16MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 113.0,
+      "ducto": 87.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 185MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 139.0,
+      "ducto": 108.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 25MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 171.0,
+      "ducto": 134.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 35MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 211.0,
+      "ducto": 167.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 4MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 250.0,
+      "ducto": 201.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 50MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 285.0,
+      "ducto": 231.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 6MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 324.0,
+      "ducto": 264.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 70MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 365.0,
+      "ducto": 300.0,
+      "d": "FREETOX N2XOH 0.6/1KV TRI 95MM2",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 5.0,
+      "ducto": 6.0,
+      "d": "TTRF-70 NLT 4×18AWG",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 8.0,
+      "ducto": 9.0,
+      "d": "TTRF-70 NLT 3×16AWG",
+      "k": "INDECO",
+      "o": "-"
+    },
+    {
+      "aire": 11.0,
+      "ducto": 12.0,
+      "d": "TTRF-70 NLT 4×14AWG",
+      "k": "INDECO",
+      "o": "-"
+    }
+  ],
+  "TERMINAL FUERZA": [
+    {
+      "a": 3.0,
+      "h": 5.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 24AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 7.0,
+      "h": 10.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 22AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 10.0,
+      "h": 13.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 20AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 13.0,
+      "h": 15.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 18AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 15.0,
+      "h": 18.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 16AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 20.0,
+      "h": 25.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 14AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 28.0,
+      "h": 32.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 12AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 36.0,
+      "h": 40.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 10AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 50.0,
+      "h": 60.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 8AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 70.0,
+      "h": 80.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 6AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 95.0,
+      "h": 110.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 4AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 125.0,
+      "h": 140.0,
+      "d": "TERMINAL SOBREMOLDEADO TUBULAR 2AWG",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 7.0,
+      "h": 18.0,
+      "d": "TERMINAL AISLADO OJAL 22-16AWG AG 1/8\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 7.0,
+      "h": 18.0,
+      "d": "TERMINAL AISLADO OJAL 22-16AWG AG 5/32\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 7.0,
+      "h": 18.0,
+      "d": "TERMINAL AISLADO OJAL 22-16AWG AG 3/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 7.0,
+      "h": 18.0,
+      "d": "TERMINAL AISLADO OJAL 22-16AWG AG 1/4\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 7.0,
+      "h": 18.0,
+      "d": "TERMINAL AISLADO OJAL 22-16AWG AG 5/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 15.0,
+      "h": 25.0,
+      "d": "TERMINAL AISLADO OJAL 16-14AWG AG 1/8\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 15.0,
+      "h": 25.0,
+      "d": "TERMINAL AISLADO OJAL 16-14AWG AG 3/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 15.0,
+      "h": 25.0,
+      "d": "TERMINAL AISLADO OJAL 16-14AWG AG 1/4\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 15.0,
+      "h": 25.0,
+      "d": "TERMINAL AISLADO OJAL 16-14AWG AG 5/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 28.0,
+      "h": 40.0,
+      "d": "TERMINAL AISLADO OJAL 12-10AWG AG 5/32\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 28.0,
+      "h": 40.0,
+      "d": "TERMINAL AISLADO OJAL 12-10AWG AG 3/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 28.0,
+      "h": 40.0,
+      "d": "TERMINAL AISLADO OJAL 12-10AWG AG 1/4\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 28.0,
+      "h": 40.0,
+      "d": "TERMINAL AISLADO OJAL 12-10AWG AG 5/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 28.0,
+      "h": 40.0,
+      "d": "TERMINAL AISLADO OJAL 12-10AWG AG 3/8\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 28.0,
+      "h": 40.0,
+      "d": "TERMINAL AISLADO OJAL 12-10AWG AG 7/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 20.0,
+      "h": 25.0,
+      "d": "TERMINAL COMPRESIÓN 2.5MM2 AG 3/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 28.0,
+      "h": 32.0,
+      "d": "TERMINAL COMPRESIÓN 4MM2 AG 1/4\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 36.0,
+      "h": 40.0,
+      "d": "TERMINAL COMPRESIÓN 6MM2 AG 1/4\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 50.0,
+      "h": 60.0,
+      "d": "TERMINAL COMPRESIÓN 10MM2 AG 1/4\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 50.0,
+      "h": 60.0,
+      "d": "TERMINAL COMPRESIÓN 10MM2 AG 5/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 70.0,
+      "h": 80.0,
+      "d": "TERMINAL COMPRESIÓN 16MM2 AG 1/4\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 70.0,
+      "h": 80.0,
+      "d": "TERMINAL COMPRESIÓN 16MM2 AG 5/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 70.0,
+      "h": 80.0,
+      "d": "TERMINAL COMPRESIÓN 16MM2 AG 3/8\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 70.0,
+      "h": 80.0,
+      "d": "TERMINAL COMPRESIÓN 16MM2 AG 1/2\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 95.0,
+      "h": 110.0,
+      "d": "TERMINAL COMPRESIÓN 25MM2 AG 5/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 95.0,
+      "h": 110.0,
+      "d": "TERMINAL COMPRESIÓN 25MM2 AG 3/8\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 125.0,
+      "h": 140.0,
+      "d": "TERMINAL COMPRESIÓN 35MM2 AG 1/2\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 125.0,
+      "h": 140.0,
+      "d": "TERMINAL COMPRESIÓN 35MM2 AG 5/8\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 150.0,
+      "h": 170.0,
+      "d": "TERMINAL COMPRESIÓN 50MM2 AG 5/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 150.0,
+      "h": 170.0,
+      "d": "TERMINAL COMPRESIÓN 50MM2 AG 3/8\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 150.0,
+      "h": 170.0,
+      "d": "TERMINAL COMPRESIÓN 50MM2 AG 1/2\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 190.0,
+      "h": 210.0,
+      "d": "TERMINAL COMPRESIÓN 70MM2 AG 5/16\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 190.0,
+      "h": 210.0,
+      "d": "TERMINAL COMPRESIÓN 70MM2 AG 3/8\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 190.0,
+      "h": 210.0,
+      "d": "TERMINAL COMPRESIÓN 70MM2 AG 1/2\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 230.0,
+      "h": 260.0,
+      "d": "TERMINAL COMPRESIÓN 95MM2 AG 3/8\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    },
+    {
+      "a": 230.0,
+      "h": 260.0,
+      "d": "TERMINAL COMPRESIÓN 95MM2 AG 1/2\"",
+      "k": "CAMSCO",
+      "o": "-",
+      "t": null
+    }
+  ],
+  "BORNERA DE TIERRA": [
+    {
+      "a": 28.0,
+      "h": 32.0,
+      "d": "BORNERA TORNILLO TIERRA 4mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV42PE",
+      "t": null
+    },
+    {
+      "a": 36.0,
+      "h": 40.0,
+      "d": "BORNERA TORNILLO TIERRA 6mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV62PE",
+      "t": null
+    },
+    {
+      "a": 50.0,
+      "h": 60.0,
+      "d": "BORNERA TORNILLO TIERRA 10mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV102PE",
+      "t": null
+    },
+    {
+      "a": 70.0,
+      "h": 80.0,
+      "d": "BORNERA TORNILLO TIERRA 16mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV162PE",
+      "t": null
+    },
+    {
+      "a": 125.0,
+      "h": 140.0,
+      "d": "BORNERA TORNILLO TIERRA 35mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV352PE",
+      "t": null
+    }
+  ],
+  "BORNERAS DE FUERZA": [
+    {
+      "a": 20.0,
+      "h": 25.0,
+      "d": "BORNERA UNIVERSAL TORNILLO 2.5mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV22",
+      "t": null
+    },
+    {
+      "a": 28.0,
+      "h": 32.0,
+      "d": "BORNERA UNIVERSAL TORNILLO 4mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV42",
+      "t": null
+    },
+    {
+      "a": 36.0,
+      "h": 40.0,
+      "d": "BORNERA UNIVERSAL TORNILLO 6mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV62",
+      "t": null
+    },
+    {
+      "a": 50.0,
+      "h": 60.0,
+      "d": "BORNERA UNIVERSAL TORNILLO 10mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV102",
+      "t": null
+    },
+    {
+      "a": 70.0,
+      "h": 80.0,
+      "d": "BORNERA UNIVERSAL TORNILLO 16mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV162",
+      "t": null
+    },
+    {
+      "a": 125.0,
+      "h": 140.0,
+      "d": "BORNERA UNIVERSAL TORNILLO 35mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV352",
+      "t": null
+    },
+    {
+      "a": 190.0,
+      "h": 210.0,
+      "d": "BORNERA UNIVERSAL TORNILLO 70mm²",
+      "k": "SCHNEIDER",
+      "o": "NSYTRV702",
+      "t": null
+    }
+  ],
+  "TAPA LATERAL DE BORNERA": [
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "PLACA SEP. BORNERAS 2.5/4/6/10MM",
+      "k": "SCHNEIDER",
+      "o": "NSYTRAP22",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "PLACA SEP. BORNERAS 2 PISOS NSYTRV24D",
+      "k": "SCHNEIDER",
+      "o": "NSYTRAPE24",
+      "t": null
+    },
+    {
+      "a": 0,
+      "h": 999.0,
+      "d": "PLACA SEP. BORNERAS NSYTRV952BB/1502BB",
+      "k": "SCHNEIDER",
+      "o": "NSYTRAC952",
+      "t": null
+    }
+  ]
+}
